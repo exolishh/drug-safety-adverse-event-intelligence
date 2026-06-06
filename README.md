@@ -30,6 +30,34 @@ safety signals?
 
 ---
 
+## Key Terms
+
+**Adverse Event**
+Any negative or unintended experience a patient reports 
+while taking a medication. This includes side effects, 
+allergic reactions, worsening symptoms, or any outcome 
+the patient found harmful or unpleasant.
+
+**Adverse Event Burden**
+How heavily a drug or condition category is associated 
+with negative patient experiences. A high adverse event 
+burden means a large proportion of patients reported 
+problems with that medication.
+
+**Risk-Benefit Tension**
+When a drug is highly effective at treating a condition 
+but also causes significant adverse events. These drugs 
+work well but patients suffer in the process — making 
+them the most complex medications for doctors to prescribe.
+
+**Pharmacovigilance**
+The science of monitoring drug safety after medications 
+reach the market. Pharmacovigilance teams at companies 
+like Sanofi track patient reports to detect safety 
+signals early and protect public health.
+
+---
+
 ## Hypotheses
 Before touching the data I wrote down 6 hypotheses 
 and let the results decide.
