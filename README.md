@@ -52,8 +52,8 @@ them the most complex medications for doctors to prescribe.
 
 **Pharmacovigilance**
 The science of monitoring drug safety after medications 
-reach the market. Pharmacovigilance teams at companies 
-like Sanofi track patient reports to detect safety 
+reach the market. Pharmacovigilance teams at companies
+track patient reports to detect safety 
 signals early and protect public health.
 
 ---
